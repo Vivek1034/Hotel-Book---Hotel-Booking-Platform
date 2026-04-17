@@ -1,0 +1,1 @@
+import{j as e,L as s}from"./index-Dzl4EFeW.js";const a=()=>e.jsxs("div",{className:"container py-5 text-center",children:[e.jsx("h1",{className:"display-5",children:"404"}),e.jsx("p",{className:"text-muted",children:"The page you requested could not be found."}),e.jsx(s,{to:"/",className:"btn btn-primary",children:"Go Home"})]});export{a as default};

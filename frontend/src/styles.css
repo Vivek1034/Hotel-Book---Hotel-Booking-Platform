@@ -1,0 +1,35 @@
+:root {
+  --hb-primary: #0d6efd;
+  --hb-secondary: #0a4abf;
+  --hb-bg: #f5f8fc;
+  --hb-accent: #eaf2ff;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top right, #dce9ff, #f8fbff 40%, #eef3fb 100%);
+  color: #1f2937;
+}
+
+.app-bg {
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(130deg, #1d3557, #2a5f9e, #3a86ff);
+  box-shadow: 0 18px 40px rgba(13, 45, 99, 0.25);
+}
+
+.hotel-cover {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12) !important;
+}
